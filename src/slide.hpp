@@ -1,3 +1,4 @@
-#include <string>
+#pragma
 
-std::string slide();
+void arrayShift(int arr[], int size, int shifts);
+
